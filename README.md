@@ -35,7 +35,7 @@ python main.py
 
 Projeto em equipe desenvolvido na FATEC Barueri:
 
-- Denilson Conceição de Oliveira
+- Denilson Conceição de Oliveira — [LinkedIn](https://www.linkedin.com/in/denilson-co)
 - Jonathas Yoshioka Olsen Trajano da Silva
 - Leonardo Zanata de Jesus
 - Matheus Garcia Bertoi
